@@ -7,11 +7,11 @@ Hi, I'm Liz! I recently graduated from William & Mary with a BBA in Business Ana
 Email: evdupree@gmail.com
 Phone: 202-602-2820
 
-## Programming and Analytics:
-# SQL (queries, joins), Python (pandas, numpy), R (dplyr, ggplot2), VBA
+### Programming and Analytics:
+SQL (queries, joins), Python (pandas, numpy), R (dplyr, ggplot2), VBA
 
-## Data Visualization:
-# Excel (Pivot Tables, VLOOKUP), PowerPoint, Tableau, Power BI, ArcGIS Online
+### Data Visualization:
+Excel (Pivot Tables, VLOOKUP), PowerPoint, Tableau, Power BI, ArcGIS Online
 
 
 ## Projects:
@@ -21,7 +21,8 @@ Phone: 202-602-2820
 -Delivered a data-driven presentation, translating findings and trade-offs for a non-technical audience
 
 **[VBA Sandwich Ordering Kiosk](https://github.com/elizabeth-dupree/Sandwich-Ordering-Kiosk-Excel-VBA)** \
-- Built an automated ordering system using Excel VBA
+- Built a sandwich ordering kiosk using VBA forms to record customer selections in a structured order sheet
+- Automated an inventory report with VBA buttons, summarizing the most-ordered sandwiches and ingredients
 - Focused on user workflow design
 
 
