@@ -4,8 +4,8 @@ Hi, I'm Liz! I recently graduated from William & Mary with a BBA in Business Ana
 
 
 ## Contact Information: 
-Email: evdupree@gmail.com
-Phone: 202-602-2820
+- Email: evdupree@gmail.com
+- Phone: 202-602-2820
 
 ### Programming and Analytics:
 SQL (queries, joins), Python (pandas, numpy), R (dplyr, ggplot2), VBA
@@ -21,8 +21,11 @@ Excel (Pivot Tables, VLOOKUP), Tableau, Power BI, ArcGIS Online
 - Automated an inventory report with VBA buttons, summarizing the most-ordered sandwiches and ingredients
 - Focused on user workflow design
 
-**Popularity of Online News:** RStudio 
+**Popularity of Online News | Machine Learning Project**
 - Redesigned the prediction task of a published online news virality study from binary to three-class classification in R
 - Compared random forest, Lasso, and BART models on accuracy and AUC, documenting limitations
 - Delivered a data-driven presentation, translating findings and trade-offs for a non-technical audience
 
+**Healthcare Informatics ACO Project** 
+- Cleaned and analyzed Accountable Care Organization (ACO) performance data from 2016-2024 and built a random forest model to identify factors associated with performance
+- Co-authored team report advising stakeholders on how to optimize preventive care in an integrated care network
