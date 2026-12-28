@@ -21,7 +21,7 @@ Excel (Pivot Tables, VLOOKUP), Tableau, Power BI, ArcGIS Online
 - Automated an inventory report with VBA buttons, summarizing the most-ordered sandwiches and ingredients
 - Focused on user workflow design
 
-**Popularity of Online News | Machine Learning Project**
+**[Popularity of Online News | Machine Learning Project](https://github.com/elizabeth-dupree/Popularity-of-Online-News-RStudio)**
 - Redesigned the prediction task of a published online news virality study from binary to three-class classification in R
 - Compared random forest, Lasso, and BART models on accuracy and AUC, documenting limitations
 - Delivered a data-driven presentation, translating findings and trade-offs for a non-technical audience
